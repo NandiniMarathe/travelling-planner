@@ -1,70 +1,140 @@
-# Getting Started with Create React App
+# AI Travel Planner
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Project Overview
 
-## Available Scripts
+AI Travel Planner is a full-stack web application that helps users generate personalized travel itineraries using artificial intelligence. Users can register, log in, enter trip details such as destination, budget, duration, and travel preferences, and receive AI-generated travel plans.
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+* User Registration and Login
+* JWT Authentication
+* AI-Powered Trip Planning
+* Personalized Travel Recommendations
+* Create and Manage Trips
+* Responsive User Interface
+* MongoDB Data Storage
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Tech Stack
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Frontend
 
-### `npm test`
+* React.js
+* React Router DOM
+* CSS
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Backend
 
-### `npm run build`
+* Node.js
+* Express.js
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Database
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+* MongoDB Atlas
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Authentication
 
-### `npm run eject`
+* JSON Web Tokens (JWT)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### AI Integration
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+* Google Gemini API
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Why This Tech Stack
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+React provides a fast and interactive user interface. Express and Node.js offer efficient backend development. MongoDB Atlas provides scalable cloud-based storage. Gemini API enables intelligent itinerary generation.
 
-## Learn More
+## Setup Instructions
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Clone Repository
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+git clone <repository-url>
 
-### Code Splitting
+### Install Dependencies
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Frontend:
 
-### Analyzing the Bundle Size
+npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Backend:
 
-### Making a Progressive Web App
+npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Configure Environment Variables
 
-### Advanced Configuration
+Create a .env file in the backend folder and add:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+MONGODB_URI=your_mongodb_connection_string
 
-### Deployment
+JWT_SECRET=your_secret_key
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+GEMINI_API_KEY=your_api_key
 
-### `npm run build` fails to minify
+### Run Application
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Backend:
+
+npm start
+
+Frontend:
+
+npm start
+
+## Deployment
+
+Frontend is deployed on Vercel.
+
+Backend is deployed on Render.
+
+MongoDB Atlas is used for cloud database storage.
+
+## High-Level Architecture
+
+1. React frontend collects user inputs.
+2. Requests are sent to Express APIs.
+3. Backend validates authentication tokens.
+4. Gemini API generates travel itineraries.
+5. MongoDB stores user and trip data.
+6. Results are displayed to the user.
+
+## Authentication and Authorization
+
+Users register using email and password. After successful login, a JWT token is generated and stored. Protected routes require valid authentication tokens. Users can only access their own trip information.
+
+## AI Agent Design and Purpose
+
+The AI agent generates personalized travel plans based on destination, travel duration, budget, and user preferences. It improves planning efficiency and provides customized recommendations.
+
+## Creative Feature
+
+A custom itinerary generation system allows users to receive travel suggestions tailored to their preferences. Users can save and revisit previously generated travel plans.
+
+## Key Design Decisions
+
+* MERN architecture for scalability.
+* JWT-based authentication for security.
+* Cloud-hosted MongoDB Atlas database.
+* AI integration using Gemini API.
+* Modular React component structure.
+
+## Trade-Offs
+
+* AI responses depend on external API availability.
+* Free hosting services may introduce startup delays.
+* Recommendation quality depends on user input quality.
+
+## Known Limitations
+
+* No offline support.
+* Limited third-party travel integrations.
+* AI-generated recommendations may occasionally require manual adjustments.
+
+## Future Improvements
+
+* Hotel and flight booking integration.
+* Map-based trip visualization.
+* Collaborative trip planning.
+* Advanced recommendation engine.
+
+## Author
+
+Nandini Marathe
